@@ -13,6 +13,7 @@ A sleek,  and minimalist landing page designed to showcase a Photoshop-themed ga
 *   **Modern Design:** Minimalist aesthetics featuring crisp typography and balanced spacing.
 
 ---
+<br>
 
 ## 📂 Project Structure
 
